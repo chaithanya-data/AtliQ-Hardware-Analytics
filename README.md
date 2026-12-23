@@ -33,8 +33,8 @@ The forecast accuracy report also uses `fact_act_est`, which holds actual and fo
 - `get_fiscal_year` and `get_fiscal_quarter`, to work with AtliQ’s fiscal calendar
 
 **Views**
-- `sales_preinv_discount`
-- `post_invoice_deductions`
+- `preinv_discount`
+- `post_invoice_discount`
 - `gross_sales`
 - `net_sales`
 
