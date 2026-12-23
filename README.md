@@ -39,8 +39,8 @@ The forecast accuracy report also uses `fact_act_est`, which holds actual and fo
 - `net_sales`
 
 **Stored procedures**
-- Monthly Gross Sales Report
--Top N markets, Top N customers by net_sales
+- Monthly Gross Sales Report 
+- Top N markets, Top N customers by net_sales
 
 **Window functions**
 - `OVER()` for net sales % share by customer and by region
